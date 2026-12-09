@@ -82,3 +82,16 @@ Run `python tools/build_release.py` from the repository. The script creates `dis
 Translations use the `aida-chatbox` text domain and WordPress language packs. The Persian `.po` file remains in `languages/` as contribution source for translate.wordpress.org; it is not loaded or shipped with the plugin. Until a language pack is published or installed by the site administrator, source strings display in English.
 
 See [the review follow-up notes](docs/wordpress-org-review.md) for DNS ownership verification and remaining reviewer decisions.
+
+## Automatic GitHub releases
+
+Push a version tag to build and publish the installation ZIP automatically:
+
+```bash
+git tag v1.0.2
+git push origin v1.0.2
+```
+
+Use a new tag for each release. Before tagging, commit matching versions in the plugin header, `AIDA_CHATBOX_VERSION`, and the readme stable tag. The workflow checks versions and syntax, runs the release builder, then publishes a GitHub release with the ZIP and generated notes. It uses the built-in `GITHUB_TOKEN`; no personal access token is required. Monitor the run in the repository's Actions tab.
+
+This workflow publishes GitHub releases only. WordPress.org submission and SVN deployment remain separate.
