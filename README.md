@@ -1,13 +1,13 @@
 # Aida Chatbox
 
-Official WordPress plugin for [Aida](https://aidasales.ir) — the AI sales assistant. Embed and configure the website chatbox from the WordPress admin (no manual script-tag edits).
+WordPress connector for the [Aida Sales AI sales assistant](https://aidasales.ir). Embed and configure the website chatbox from the WordPress admin (no manual script-tag edits).
 
 | | |
 | --- | --- |
 | **Author** | [Aida Sales](https://aidasales.ir) |
 | **License** | [GPLv2 or later](https://www.gnu.org/licenses/gpl-2.0.html) |
 | **Requires** | WordPress 5.8+, PHP 7.4+ |
-| **Stable** | 1.0.1 |
+| **Stable** | 1.0.2 |
 
 > `readme.txt` in this repo is the [WordPress.org plugin readme](https://developer.wordpress.org/plugins/wordpress-org/how-your-readme-txt-works/) format. This `README.md` is for GitHub.
 
@@ -21,7 +21,7 @@ Official WordPress plugin for [Aida](https://aidasales.ir) — the AI sales assi
 - Brand colors
 - FAQ suggestion questions (up to 3)
 - Collect visitor name and phone before chat
-- English and Persian (فارسی) admin, RTL-ready
+- Translation-ready admin with Persian (فارسی) RTL support; translations delivered through WordPress language packs
 
 ## Installation
 
@@ -57,6 +57,12 @@ The WordPress plugin is free (GPLv2). Aida’s AI service is a separate subscrip
 
 ## Changelog
 
+### 1.0.2
+
+- Use WordPress language packs; remove manual and bundled PHP translation loading.
+- Package only runtime files, the WordPress readme, and license.
+- Clarify the service identity as Aida Sales at aidasales.ir.
+
 ### 1.0.1
 
 - Fix: show seconds and “Open once” when auto-open is enabled; same for the visitor-info form text.
@@ -68,3 +74,11 @@ The WordPress plugin is free (GPLv2). Aida’s AI service is a separate subscrip
 ## Privacy
 
 When the chatbox is enabled and an API key is set, the visitor browser loads scripts from Aida’s CDN and may send chat messages and optional contact fields to Aida’s servers. See Aida’s terms and privacy policy on [aidasales.ir](https://aidasales.ir).
+
+## Building the WordPress.org ZIP
+
+Run `python tools/build_release.py` from the repository. The script creates `dist/aida-chatbox-1.0.2.zip` with one `aida-chatbox/` root and an explicit runtime allowlist. Directory artwork (`.wordpress-org/`), translation source (`languages/`), tests, tools, review notes, Git files and earlier builds stay outside the ZIP. Upload directory artwork separately to the WordPress.org SVN assets directory after approval.
+
+Translations use the `aida-chatbox` text domain and WordPress language packs. The Persian `.po` file remains in `languages/` as contribution source for translate.wordpress.org; it is not loaded or shipped with the plugin. Until a language pack is published or installed by the site administrator, source strings display in English.
+
+See [the review follow-up notes](docs/wordpress-org-review.md) for DNS ownership verification and remaining reviewer decisions.

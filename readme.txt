@@ -2,17 +2,17 @@
 Contributors: mohsenadc
 Tags: chatbot, ai chat, live chat, customer support, sales
 Requires at least: 5.8
-Tested up to: 6.7
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Official WordPress plugin for Aida — the AI sales assistant. Embed and configure the website chatbox from the admin.
+Connect your site to the Aida AI sales assistant at aidasales.ir. Embed and configure its chatbox from the admin.
 
 == Description ==
 
-**This is the official Aida Chatbox plugin**, published by [Aida Sales](https://aidasales.ir) (the makers of Aida).
+Aida Chatbox connects WordPress to the AI sales assistant operated at [aidasales.ir](https://aidasales.ir), published by Aida Sales.
 
 **Aida** ([aidasales.ir](https://aidasales.ir)) is an AI sales assistant that talks to your customers wherever they are — website, Instagram, Telegram, and CRM — 24/7. Aida answers questions, understands needs, persuades toward purchase, and records leads in your CRM so your sales team can focus on high-value conversations.
 
@@ -48,9 +48,9 @@ Learn more:
 * Live demos: [https://aidasales.ir/i](https://aidasales.ir/i)
 * App / channel settings: [https://app.aidasales.ir](https://app.aidasales.ir)
 
-= Bilingual admin =
+= Translations =
 
-English and Persian (فارسی). The UI follows your WordPress language and is RTL-ready for Persian.
+The admin is translation-ready and follows your WordPress language, with RTL support for Persian (فارسی). Translations are managed through translate.wordpress.org and delivered by WordPress language packs when available. Persian translation source is maintained in the GitHub repository for contribution; translation files are not bundled in the plugin ZIP.
 
 = Privacy =
 
@@ -88,6 +88,11 @@ Visit [aidasales.ir/i](https://aidasales.ir/i) for live demos.
 
 == Changelog ==
 
+= 1.0.2 =
+* Use WordPress language packs instead of bundled translations and manual text-domain loading.
+* Exclude directory artwork and development files from the installation ZIP.
+* Clarify that the connector serves Aida Sales at aidasales.ir.
+
 = 1.0.1 =
 * Fix: show seconds and “Open once” when auto-open is enabled; same for the visitor-info form text.
 
@@ -95,6 +100,9 @@ Visit [aidasales.ir/i](https://aidasales.ir/i) for live demos.
 * Initial release: admin settings, live config loader, cache-friendly updates, English / Persian UI, Aida branding.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Directory review cleanup. Translations now use WordPress language packs; Persian availability depends on the published language pack.
 
 = 1.0.1 =
 Fixes missing auto-open options (seconds / open once) in the settings screen.
