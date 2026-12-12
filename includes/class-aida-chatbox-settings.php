@@ -1,6 +1,6 @@
 <?php
 /**
- * Settings storage and sanitization for Aida Chatbox.
+ * Settings storage and sanitization for Aivandis Sales Chatbox for Aida.
  *
  * Attribute names and defaults mirror app.aidasales.ir chatbox settings
  * (see AiDa_Front Chatbox.tsx script tag builder).
@@ -133,7 +133,7 @@ class Aida_Chatbox_Settings {
 	/**
 	 * Sanitize and normalize settings input.
 	 *
-	 * @param array $input Raw input.
+	 * @param array $input Unslashed input.
 	 * @return array
 	 */
 	public static function sanitize( array $input ) {
@@ -143,28 +143,28 @@ class Aida_Chatbox_Settings {
 		$clean['enabled'] = ! empty( $input['enabled'] );
 
 		$clean['api_key'] = isset( $input['api_key'] )
-			? sanitize_text_field( wp_unslash( $input['api_key'] ) )
+			? sanitize_text_field( $input['api_key'] )
 			: '';
 
 		$position = isset( $input['position'] )
-			? strtolower( sanitize_text_field( wp_unslash( $input['position'] ) ) )
+			? strtolower( sanitize_text_field( $input['position'] ) )
 			: 'right';
 		$clean['position'] = in_array( $position, array( 'left', 'right' ), true ) ? $position : 'right';
 
 		foreach ( array( 'bottom', 'bottom_mobile', 'side', 'side_mobile' ) as $spacing_key ) {
 			$clean[ $spacing_key ] = isset( $input[ $spacing_key ] )
-				? self::clamp_offset( wp_unslash( $input[ $spacing_key ] ) )
+				? self::clamp_offset( $input[ $spacing_key ] )
 				: 0;
 		}
 
 		$initial = isset( $input['initial_state'] )
-			? strtolower( sanitize_text_field( wp_unslash( $input['initial_state'] ) ) )
+			? strtolower( sanitize_text_field( $input['initial_state'] ) )
 			: 'closed';
 		$clean['initial_state'] = in_array( $initial, array( 'open', 'closed' ), true ) ? $initial : 'closed';
 
 		$clean['time_open_enabled'] = ! empty( $input['time_open_enabled'] );
 		$seconds                    = isset( $input['time_open_seconds'] )
-			? (int) wp_unslash( $input['time_open_seconds'] )
+			? (int) $input['time_open_seconds']
 			: 1;
 		$clean['time_open_seconds'] = max( 1, $seconds );
 		$clean['time_open_once']    = ! empty( $input['time_open_once'] ) && $clean['time_open_enabled'];
@@ -173,7 +173,7 @@ class Aida_Chatbox_Settings {
 		$clean['get_info']   = ! empty( $input['get_info'] );
 
 		$clean['get_info_text'] = isset( $input['get_info_text'] )
-			? sanitize_textarea_field( wp_unslash( $input['get_info_text'] ) )
+			? sanitize_textarea_field( $input['get_info_text'] )
 			: '';
 
 		$questions = array();
@@ -181,7 +181,7 @@ class Aida_Chatbox_Settings {
 			if ( is_array( $input['questions'] ) ) {
 				$raw_list = $input['questions'];
 			} else {
-				$raw     = wp_unslash( $input['questions'] );
+				$raw     = $input['questions'];
 				$decoded = json_decode( $raw, true );
 				if ( is_array( $decoded ) ) {
 					$raw_list = $decoded;
@@ -218,7 +218,7 @@ class Aida_Chatbox_Settings {
 	 * @return string
 	 */
 	public static function sanitize_hex( $raw, $fallback ) {
-		$value = strtolower( ltrim( sanitize_text_field( wp_unslash( (string) $raw ) ), '#' ) );
+		$value = strtolower( ltrim( sanitize_text_field( (string) $raw ), '#' ) );
 		if ( preg_match( '/^[0-9a-f]{3}$/', $value ) ) {
 			$value = $value[0] . $value[0] . $value[1] . $value[1] . $value[2] . $value[2];
 		}

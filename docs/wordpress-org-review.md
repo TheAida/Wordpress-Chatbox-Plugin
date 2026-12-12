@@ -1,3 +1,11 @@
+# Current review update — 13 December 2026
+
+The reviewer accepted aidasales.ir domain verification but rejected the old Aida Chatbox display name and slug. The replacement is **Aivandis Sales Chatbox for Aida**, requested slug `aivandis-sales-chatbox-for-aida`, version 1.0.4. The plugin header, text domain, main filename, admin title, ZIP root, translation source and GitHub release workflow use the replacement identity. Existing internal settings keys and a legacy REST config route remain compatible.
+
+This supersedes earlier notes below suggesting retention of the old name. The new name is subject to reviewer acceptance; web searches are not trademark clearance. The directory slug change was explicitly requested in the upload form Additional Information. No review email was sent, as requested by the owner; staff assignment of the new slug remains pending.
+
+---
+
 # WordPress.org review follow-up
 
 Review: 17 October 2026, submitted ZIP 1.0.1. Updated ZIP: `dist/aida-chatbox-1.0.2.zip`.

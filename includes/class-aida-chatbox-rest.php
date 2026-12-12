@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 class Aida_Chatbox_Rest {
 
-	const NAMESPACE = 'aida-chatbox/v1';
+	const NAMESPACE = 'aivandis-sales-chatbox-for-aida/v1';
 	const ROUTE     = '/config';
 
 	/**
@@ -26,18 +26,20 @@ class Aida_Chatbox_Rest {
 	}
 
 	/**
-	 * Register GET /wp-json/aida-chatbox/v1/config
+	 * Register the current config route and a compatibility route for cached pages.
 	 */
 	public static function register_routes() {
-		register_rest_route(
-			self::NAMESPACE,
-			self::ROUTE,
-			array(
-				'methods'             => WP_REST_Server::READABLE,
-				'callback'            => array( __CLASS__, 'get_config' ),
-				'permission_callback' => '__return_true',
-			)
-		);
+		foreach ( array( self::NAMESPACE, 'aida-chatbox/v1' ) as $namespace ) {
+			register_rest_route(
+				$namespace,
+				self::ROUTE,
+				array(
+					'methods'             => WP_REST_Server::READABLE,
+					'callback'            => array( __CLASS__, 'get_config' ),
+					'permission_callback' => '__return_true',
+				)
+			);
+		}
 	}
 
 	/**

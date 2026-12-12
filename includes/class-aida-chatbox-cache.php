@@ -31,6 +31,8 @@ class Aida_Chatbox_Cache {
 		if ( class_exists( 'LiteSpeed_Cache_API' ) && method_exists( 'LiteSpeed_Cache_API', 'purge_all' ) ) {
 			LiteSpeed_Cache_API::purge_all();
 		}
+		// This action is owned by LiteSpeed Cache; its name must match that plugin.
+		// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- Third-party integration hook.
 		do_action( 'litespeed_purge_all' );
 
 		// W3 Total Cache.
@@ -62,10 +64,14 @@ class Aida_Chatbox_Cache {
 		}
 
 		// Hummingbird.
+		// This action is owned by Hummingbird; its name must match that plugin.
+		// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- Third-party integration hook.
 		do_action( 'wphb_clear_page_cache' );
 
 		// Cloudflare plugin (if present).
 		if ( class_exists( 'CF\WordPress\Hooks' ) ) {
+			// This action is owned by Cloudflare; its name must match that plugin.
+			// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- Third-party integration hook.
 			do_action( 'cloudflare_purge_everything' );
 		}
 
@@ -75,7 +81,7 @@ class Aida_Chatbox_Cache {
 		}
 
 		/**
-		 * Fires after Aida Chatbox requests a cache purge.
+		 * Fires after Aivandis Sales Chatbox for Aida requests a cache purge.
 		 *
 		 * Third-party cache layers can listen to this hook.
 		 */
@@ -104,8 +110,9 @@ class Aida_Chatbox_Cache {
 		}
 		$excluded[] = 'cdn.aidasales.ir/chatbox/(.*)';
 		$excluded[] = 'aida-chatbot';
-		$excluded[] = 'aida-chatbox';
+		$excluded[] = 'aivandis-sales-chatbox-for-aida';
 		$excluded[] = '/aida-chatbox/assets/js/loader.js';
+		$excluded[] = '/aivandis-sales-chatbox-for-aida/assets/js/loader.js';
 		return $excluded;
 	}
 
@@ -117,7 +124,7 @@ class Aida_Chatbox_Cache {
 		if ( ! is_array( $patterns ) ) {
 			$patterns = array();
 		}
-		$patterns[] = 'aida-chatbox';
+		$patterns[] = 'aivandis-sales-chatbox-for-aida';
 		$patterns[] = 'aida-chatbot';
 		$patterns[] = 'cdn\.aidasales\.ir/chatbox';
 		$patterns[] = 'aidaChatboxLoader';

@@ -1,4 +1,4 @@
-# Aida Chatbox
+# Aivandis Sales Chatbox for Aida
 
 WordPress connector for the [Aida Sales AI sales assistant](https://aidasales.ir). Embed and configure the website chatbox from the WordPress admin (no manual script-tag edits).
 
@@ -7,7 +7,7 @@ WordPress connector for the [Aida Sales AI sales assistant](https://aidasales.ir
 | **Author** | [Aida Sales](https://aidasales.ir) |
 | **License** | [GPLv2 or later](https://www.gnu.org/licenses/gpl-2.0.html) |
 | **Requires** | WordPress 5.8+, PHP 7.4+ |
-| **Stable** | 1.0.2 |
+| **Stable** | 1.0.4 |
 
 > `readme.txt` in this repo is the [WordPress.org plugin readme](https://developer.wordpress.org/plugins/wordpress-org/how-your-readme-txt-works/) format. This `README.md` is for GitHub.
 
@@ -25,9 +25,9 @@ WordPress connector for the [Aida Sales AI sales assistant](https://aidasales.ir
 
 ## Installation
 
-1. Upload the `aida-chatbox` folder to `/wp-content/plugins/`, or install the ZIP via **Plugins → Add New**.
-2. Activate **Aida Chatbox**.
-3. Open **Aida Chatbox** in the admin menu.
+1. Upload the `aivandis-sales-chatbox-for-aida` folder to `/wp-content/plugins/`, or install the ZIP via **Plugins → Add New**.
+2. Activate **Aivandis Sales Chatbox for Aida**.
+3. Open **Aivandis Sales Chatbox for Aida** in the admin menu.
 4. Paste your API key from [app.aidasales.ir](https://app.aidasales.ir) → Channel Settings and save.
 5. Remove any old hard-coded Aida `<script>` tag from your theme or page builder.
 
@@ -57,6 +57,14 @@ The WordPress plugin is free (GPLv2). Aida’s AI service is a separate subscrip
 
 ## Changelog
 
+### 1.0.4
+
+- Rename the plugin and text domain to Aivandis Sales Chatbox for Aida. Existing option storage and legacy config URLs remain compatible.
+
+### 1.0.3
+
+- Sanitize POST settings, preserve literal backslashes by unslashing once, prefix template variables, and document external cache hooks.
+
 ### 1.0.2
 
 - Use WordPress language packs; remove manual and bundled PHP translation loading.
@@ -77,21 +85,12 @@ When the chatbox is enabled and an API key is set, the visitor browser loads scr
 
 ## Building the WordPress.org ZIP
 
-Run `python tools/build_release.py` from the repository. The script creates `dist/aida-chatbox-1.0.2.zip` with one `aida-chatbox/` root and an explicit runtime allowlist. Directory artwork (`.wordpress-org/`), translation source (`languages/`), tests, tools, review notes, Git files and earlier builds stay outside the ZIP. Upload directory artwork separately to the WordPress.org SVN assets directory after approval.
+Run `python tools/build_release.py` from the repository. The script creates `dist/aivandis-sales-chatbox-for-aida-1.0.4.zip` with one `aivandis-sales-chatbox-for-aida/` root and an explicit runtime allowlist. Directory artwork (`.wordpress-org/`), translation source (`languages/`), tests, tools, review notes, Git files and earlier builds stay outside the ZIP. Upload directory artwork separately to the WordPress.org SVN assets directory after approval.
 
-Translations use the `aida-chatbox` text domain and WordPress language packs. The Persian `.po` file remains in `languages/` as contribution source for translate.wordpress.org; it is not loaded or shipped with the plugin. Until a language pack is published or installed by the site administrator, source strings display in English.
+Translations use the `aivandis-sales-chatbox-for-aida` text domain and WordPress language packs. The Persian `.po` file remains in `languages/` as contribution source for translate.wordpress.org; it is not loaded or shipped with the plugin. Until a language pack is published or installed by the site administrator, source strings display in English.
 
 See [the review follow-up notes](docs/wordpress-org-review.md) for DNS ownership verification and remaining reviewer decisions.
 
 ## Automatic GitHub releases
 
-Push a version tag to build and publish the installation ZIP automatically:
-
-```bash
-git tag v1.0.2
-git push origin v1.0.2
-```
-
-Use a new tag for each release. Before tagging, commit matching versions in the plugin header, `AIDA_CHATBOX_VERSION`, and the readme stable tag. The workflow checks versions and syntax, runs the release builder, then publishes a GitHub release with the ZIP and generated notes. It uses the built-in `GITHUB_TOKEN`; no personal access token is required. Monitor the run in the repository's Actions tab.
-
-This workflow publishes GitHub releases only. WordPress.org submission and SVN deployment remain separate.
+Push a new tag matching the plugin header, runtime version and readme stable tag (for example `v1.0.4`) to run `.github/workflows/release.yml`. The workflow builds the install ZIP and publishes it as a GitHub release. WordPress.org submission and SVN deployment remain separate.

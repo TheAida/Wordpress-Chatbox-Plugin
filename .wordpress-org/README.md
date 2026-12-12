@@ -1,3 +1,9 @@
+# Listing artwork needs updating
+
+The existing artwork is archived source for the previous Aida Chatbox name. Do not upload these images for the renamed Aivandis Sales Chatbox for Aida listing. They are excluded from the installation ZIP. New directory artwork can be supplied after naming approval.
+
+---
+
 # WordPress.org plugin assets
 
 These files are for the Plugin Directory listing (not loaded by the plugin at runtime).

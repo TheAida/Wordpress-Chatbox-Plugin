@@ -1,6 +1,6 @@
 <?php
 /**
- * Front-end loader injection for Aida Chatbox.
+ * Front-end loader injection for Aivandis Sales Chatbox for Aida.
  *
  * @package Aida_Chatbox
  */

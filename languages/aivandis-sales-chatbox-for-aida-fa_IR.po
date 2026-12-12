@@ -1,24 +1,24 @@
 # Copyright (C) 2026 Aida Sales
-# This file is distributed under the same license as the Aida Chatbox plugin.
+# This file is distributed under the same license as the Aivandis Sales Chatbox for Aida plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Aida Chatbox 1.0.0\n"
+"Project-Id-Version: Aivandis Sales Chatbox for Aida 1.0.0\n"
 "Report-Msgid-Bugs-To: https://aidasales.ir\n"
 "Language: fa_IR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Domain: aida-chatbox\n"
+"X-Domain: aivandis-sales-chatbox-for-aida\n"
 
 msgid "Settings"
 msgstr "تنظیمات"
 
-msgid "Aida Chatbox"
-msgstr "چت‌باکس آیدا"
+msgid "Aivandis Sales Chatbox for Aida"
+msgstr "چت‌باکس فروش آیوندیس"
 
-msgid "Aida Chatbox Settings"
-msgstr "تنظیمات چت‌باکس آیدا"
+msgid "Aivandis Sales Chatbox for Aida Settings"
+msgstr "تنظیمات چت‌باکس فروش آیوندیس"
 
 msgid "Aida"
 msgstr "آیدا"
@@ -56,7 +56,7 @@ msgstr "تنظیمات ذخیره شد. کش صفحات پاک شد تا چت‌
 msgid "Enable chatbox"
 msgstr "فعال‌سازی چت‌باکس"
 
-msgid "Show Aida Chatbox on the public site"
+msgid "Show Aivandis Sales Chatbox for Aida on the public site"
 msgstr "نمایش چت‌باکس آیدا در سایت"
 
 msgid "API key"

@@ -1,6 +1,6 @@
 <?php
 /**
- * WordPress admin settings page for Aida Chatbox.
+ * WordPress admin settings page for Aivandis Sales Chatbox for Aida.
  *
  * @package Aida_Chatbox
  */
@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 class Aida_Chatbox_Admin {
 
-	const PAGE_SLUG = 'aida-chatbox';
+	const PAGE_SLUG = 'aivandis-sales-chatbox-for-aida';
 
 	/**
 	 * Register admin hooks.
@@ -34,7 +34,7 @@ class Aida_Chatbox_Admin {
 		$url = admin_url( 'admin.php?page=' . self::PAGE_SLUG );
 		array_unshift(
 			$links,
-			'<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings', 'aida-chatbox' ) . '</a>'
+			'<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings', 'aivandis-sales-chatbox-for-aida' ) . '</a>'
 		);
 		return $links;
 	}
@@ -51,8 +51,8 @@ class Aida_Chatbox_Admin {
 			return $links;
 		}
 
-		$links[] = '<a href="https://aidasales.ir" target="_blank" rel="noopener noreferrer">' . esc_html__( 'About Aida', 'aida-chatbox' ) . '</a>';
-		$links[] = '<a href="https://aidasales.ir/i" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Live demos', 'aida-chatbox' ) . '</a>';
+		$links[] = '<a href="https://aidasales.ir" target="_blank" rel="noopener noreferrer">' . esc_html__( 'About Aida', 'aivandis-sales-chatbox-for-aida' ) . '</a>';
+		$links[] = '<a href="https://aidasales.ir/i" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Live demos', 'aivandis-sales-chatbox-for-aida' ) . '</a>';
 
 		return $links;
 	}
@@ -62,8 +62,8 @@ class Aida_Chatbox_Admin {
 	 */
 	public static function register_menu() {
 		add_menu_page(
-			__( 'Aida Chatbox', 'aida-chatbox' ),
-			__( 'Aida Chatbox', 'aida-chatbox' ),
+			__( 'Aivandis Sales Chatbox for Aida', 'aivandis-sales-chatbox-for-aida' ),
+			__( 'Aivandis Sales Chatbox for Aida', 'aivandis-sales-chatbox-for-aida' ),
 			'manage_options',
 			self::PAGE_SLUG,
 			array( __CLASS__, 'render_page' ),
@@ -113,7 +113,7 @@ class Aida_Chatbox_Admin {
 		check_admin_referer( 'aida_chatbox_save_settings', 'aida_chatbox_nonce' );
 
 		$raw = isset( $_POST['aida_chatbox'] ) && is_array( $_POST['aida_chatbox'] )
-			? wp_unslash( $_POST['aida_chatbox'] )
+			? map_deep( wp_unslash( $_POST['aida_chatbox'] ), 'sanitize_textarea_field' )
 			: array();
 
 		// Checkboxes: missing keys mean unchecked.
@@ -130,7 +130,7 @@ class Aida_Chatbox_Admin {
 		add_settings_error(
 			'aida_chatbox',
 			'aida_chatbox_saved',
-			__( 'Settings saved. Page caches were purged so the chatbox updates immediately.', 'aida-chatbox' ),
+			__( 'Settings saved. Page caches were purged so the chatbox updates immediately.', 'aivandis-sales-chatbox-for-aida' ),
 			'success'
 		);
 	}
@@ -146,8 +146,6 @@ class Aida_Chatbox_Admin {
 		$settings       = Aida_Chatbox_Settings::get();
 		$questions_text = implode( "\n", (array) $settings['questions'] );
 		$is_rtl         = Aida_Chatbox_I18n::is_rtl();
-		$logo_url       = AIDA_CHATBOX_URL . 'assets/images/aida-logo.png';
-		$face_url       = AIDA_CHATBOX_URL . 'assets/images/aida-face.png';
 
 		require AIDA_CHATBOX_PATH . 'admin/views/settings-page.php';
 	}

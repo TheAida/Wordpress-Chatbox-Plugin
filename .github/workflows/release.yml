@@ -30,7 +30,7 @@ jobs:
           python - <<'PY'
           import os, re
           from pathlib import Path
-          source = Path('aida-chatbox.php').read_text(encoding='utf-8')
+          source = Path('aivandis-sales-chatbox-for-aida.php').read_text(encoding='utf-8')
           version = re.search(r"^ \* Version:\s+(\d+\.\d+\.\d+)\s*$", source, re.M).group(1)
           if os.environ['RELEASE_TAG'] != 'v' + version:
               raise SystemExit('Tag must match the plugin header version')
@@ -45,7 +45,7 @@ jobs:
           while IFS= read -r -d '' file; do
             php -l "$file"
           done < <(find admin assets includes -type f -name '*.php' -print0)
-          php -l aida-chatbox.php
+          php -l aivandis-sales-chatbox-for-aida.php
           php -l uninstall.php
           node --check assets/js/admin.js
           node --check assets/js/loader.js
@@ -61,9 +61,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          archive="dist/aida-chatbox-${RELEASE_TAG#v}.zip"
+          archive="dist/aivandis-sales-chatbox-for-aida-${RELEASE_TAG#v}.zip"
           test -f "$archive"
           gh release create "$RELEASE_TAG" "$archive" \
             --verify-tag \
-            --title "Aida Chatbox ${RELEASE_TAG#v}" \
+            --title "Aivandis Sales Chatbox for Aida ${RELEASE_TAG#v}" \
             --generate-notes

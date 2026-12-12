@@ -1,23 +1,23 @@
 <?php
 /**
- * Plugin Name:       Aida Chatbox
+ * Plugin Name:       Aivandis Sales Chatbox for Aida
  * Plugin URI:        https://github.com/TheAida/Wordpress-Chatbox-Plugin
- * Description:       Embed Aida — the AI sales assistant — on your WordPress site. Configure the chatbox from the admin; no manual script-tag edits.
- * Version:           1.0.2
+ * Description:       Connect your WordPress site to the Aida Sales service at aidasales.ir with Aivandis Sales Chatbox for Aida.
+ * Version:           1.0.4
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Aida Sales
  * Author URI:        https://aidasales.ir
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       aida-chatbox
+ * Text Domain:       aivandis-sales-chatbox-for-aida
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AIDA_CHATBOX_VERSION', '1.0.2' );
+define( 'AIDA_CHATBOX_VERSION', '1.0.4' );
 define( 'AIDA_CHATBOX_FILE', __FILE__ );
 define( 'AIDA_CHATBOX_PATH', plugin_dir_path( __FILE__ ) );
 define( 'AIDA_CHATBOX_URL', plugin_dir_url( __FILE__ ) );

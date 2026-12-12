@@ -57,10 +57,10 @@ class Aida_Chatbox_I18n {
 			return $plugins;
 		}
 
-		$plugins[ $basename ]['Name']        = __( 'Aida Chatbox', 'aida-chatbox' );
+		$plugins[ $basename ]['Name']        = __( 'Aivandis Sales Chatbox for Aida', 'aivandis-sales-chatbox-for-aida' );
 		$plugins[ $basename ]['Description'] = __(
-			'Embed Aida — the AI sales assistant — on your WordPress site. Configure the chatbox from the admin; no manual script-tag edits.',
-			'aida-chatbox'
+			'Connect your WordPress site to the Aida Sales service at aidasales.ir with Aivandis Sales Chatbox for Aida.',
+			'aivandis-sales-chatbox-for-aida'
 		);
 
 		return $plugins;

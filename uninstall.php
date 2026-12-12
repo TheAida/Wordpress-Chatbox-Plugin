@@ -1,6 +1,6 @@
 <?php
 /**
- * Uninstall cleanup for Aida Chatbox.
+ * Uninstall cleanup for Aivandis Sales Chatbox for Aida.
  *
  * @package Aida_Chatbox
  */
