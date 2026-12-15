@@ -1,0 +1,165 @@
+# Persian text reviewed and approved by the owner in this publication session.
+msgid ""
+msgstr "Project-Id-Version: چت‌باکس فروش آیدا 1.0.4\nReport-Msgid-Bugs-To: https://aidasales.ir\nLanguage: fa_IR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: aivandis-sales-chatbox-for-aida\n"
+
+msgid "Connect your site to the Aida AI sales assistant at aidasales.ir. Embed and configure its chatbox from the admin."
+msgstr "چت‌باکس آیدا را به سایت وردپرسی خود اضافه کنید و ظاهر و رفتار آن را از پیشخوان تنظیم کنید."
+
+msgid "Aivandis Sales Chatbox for Aida"
+msgstr "چت‌باکس فروش آیدا"
+
+msgid "Visit <a href=\"https://aidasales.ir/i\">aidasales.ir/i</a> for live demos."
+msgstr "نمونه‌های زنده در <a href=\"https://aidasales.ir/i\">وب‌سایت آیدا</a> در دسترس‌اند."
+
+msgid "The WordPress plugin is free (GPLv2). Aida’s AI service is a separate subscription; see plans and trial options on <a href=\"https://aidasales.ir\">aidasales.ir</a>."
+msgstr "خود افزونهٔ وردپرس رایگان و متن‌باز است. سرویس هوش مصنوعی آیدا اشتراک جداگانه دارد. تعرفه‌ها و شرایط استفادهٔ آزمایشی را در <a href=\"https://aidasales.ir\">وب‌سایت آیدا</a> ببینید."
+
+msgid "Yes. Settings are loaded from WordPress on each page view (not frozen inside cached HTML). Saving also purges common page caches."
+msgstr "بله. تنظیمات چت‌باکس هنگام بازدید صفحه از وردپرس دریافت می‌شود. همچنین با ذخیرهٔ تنظیمات، افزونه درخواست پاک‌سازی کش را برای ابزارهای کش پشتیبانی‌شده ارسال می‌کند."
+
+msgid "No. Enter the API key and options here. The plugin loads the chatbox for you."
+msgstr "خیر. با ثبت کلید اتصال و تنظیم گزینه‌ها، افزونه چت‌باکس را در سایت بارگذاری می‌کند."
+
+msgid "Yes. Create an account at <a href=\"https://aidasales.ir\">aidasales.ir</a>, get your website chatbox API key from the app, then paste it into this plugin."
+msgstr "بله. در <a href=\"https://aidasales.ir\">وب‌سایت آیدا</a> حساب بسازید، کلید اتصال چت‌باکس وب‌سایت را از برنامه دریافت کنید و در تنظیمات افزونه وارد کنید."
+
+msgid "Where can I see Aida in action?"
+msgstr "نمونهٔ واقعی چت‌باکس را کجا ببینم؟"
+
+msgid "Is the chatbox free?"
+msgstr "آیا استفاده از چت‌باکس رایگان است؟"
+
+msgid "Will settings update if I use WP Rocket or another cache plugin?"
+msgstr "آیا تغییر تنظیمات با وجود افزونهٔ کش اعمال می‌شود؟"
+
+msgid "Do I still paste the script tag from the Aida app?"
+msgstr "آیا باید کد چت‌باکس را هم در سایت قرار دهم؟"
+
+msgid "Do I need an Aida account?"
+msgstr "آیا به حساب آیدا نیاز دارم؟"
+
+msgid "Remove any old hard-coded Aida <code>&lt;script&gt;</code> tag from your theme or page builder."
+msgstr "اگر قبلاً کد چت‌باکس آیدا را در قالب یا صفحه‌ساز قرار داده‌اید، تگ <code>&lt;script&gt;</code> قدیمی را حذف کنید تا چت‌باکس دوباره بارگذاری نشود."
+
+msgid "Paste your API key from <a href=\"https://app.aidasales.ir\">app.aidasales.ir</a> → Channel Settings and save."
+msgstr "کلید اتصال چت‌باکس وب‌سایت را از بخش «تنظیمات کانال» در <a href=\"https://app.aidasales.ir\">برنامهٔ آیدا</a> دریافت و در افزونه ذخیره کنید."
+
+msgid "Open <strong>Aivandis Sales Chatbox for Aida</strong> in the admin menu."
+msgstr "بخش <strong>چت‌باکس فروش آیدا</strong> را در پیشخوان باز کنید."
+
+msgid "Activate <strong>Aivandis Sales Chatbox for Aida</strong>."
+msgstr "افزونهٔ <strong>چت‌باکس فروش آیدا</strong> را فعال کنید."
+
+msgid "Upload the <code>aivandis-sales-chatbox-for-aida</code> folder to <code>/wp-content/plugins/</code>, or install the ZIP via <strong>Plugins → Add New</strong>."
+msgstr "پوشهٔ <code>aivandis-sales-chatbox-for-aida</code> را در مسیر <code>/wp-content/plugins/</code> بارگذاری کنید یا فایل نصب را از بخش <strong>افزونه‌ها ← افزودن افزونه</strong> نصب کنید."
+
+msgid "When the chatbox is enabled and an API key is set, the visitor browser loads scripts from Aida’s CDN and may send chat messages and optional contact fields to Aida’s servers so the assistant can reply. By configuring your API key you connect the site to the Aida service. See Aida’s own terms and privacy policy on <a href=\"https://aidasales.ir\">aidasales.ir</a>."
+msgstr "وقتی چت‌باکس فعال و کلید اتصال ثبت شده باشد، مرورگر بازدیدکننده اسکریپت چت‌باکس را از شبکهٔ توزیع محتوای آیدا بارگذاری می‌کند. پیام‌های گفتگو و اطلاعات تماسی که دریافتشان را فعال کرده‌اید، برای تهیهٔ پاسخ به سرورهای آیدا ارسال می‌شوند. شرایط استفاده و حریم خصوصی سرویس را در <a href=\"https://aidasales.ir\">وب‌سایت آیدا</a> بررسی کنید."
+
+msgid "The admin is translation-ready and follows your WordPress language, with RTL support for Persian (فارسی). Translations are managed through translate.wordpress.org and delivered by WordPress language packs when available. Persian translation source is maintained in the GitHub repository for contribution; translation files are not bundled in the plugin ZIP."
+msgstr "پیشخوان افزونه از زبان سایت یا حساب کاربری وردپرس پیروی می‌کند و از نمایش راست‌به‌چپ پشتیبانی می‌کند. ترجمه‌های رسمی پس از ثبت و تأیید در سامانهٔ ترجمهٔ وردپرس، از طریق بسته‌های زبان در اختیار کاربران قرار می‌گیرند."
+
+msgid "Learn more:"
+msgstr "اطلاعات بیشتر:"
+
+msgid "Aida is a <strong>Software as a Service</strong> (Guideline 6). This plugin is a connector to that service — similar to analytics or live-chat SaaS plugins."
+msgstr "این افزونه رابط اتصال وردپرس به <strong>سرویس ابری آیدا</strong> است. برای دریافت پاسخ‌های هوش مصنوعی به حساب آیدا و کلید اتصال نیاز دارید."
+
+msgid "You no longer need to copy a long script tag from the Aida app after every change."
+msgstr "پس از تغییر تنظیمات، نیازی به کپی و ویرایش دوبارهٔ کد چت‌باکس ندارید."
+
+msgid "This plugin embeds the <strong>Aida website chatbox</strong> on your WordPress site and lets you manage all widget options from <strong>Aivandis Sales Chatbox for Aida</strong> in the admin:"
+msgstr "این افزونه <strong>چت‌باکس آیدا</strong> را به سایت شما اضافه می‌کند. از بخش <strong>چت‌باکس فروش آیدا</strong> در پیشخوان وردپرس می‌توانید این موارد را تنظیم کنید:"
+
+msgid "Try live demos by industry (health, real estate, online store, education) at <a href=\"https://aidasales.ir/i\">aidasales.ir/i</a>."
+msgstr "نمونه‌های کاربرد آیدا در حوزه‌هایی مانند سلامت، املاک، فروشگاه اینترنتی و آموزش را در <a href=\"https://aidasales.ir/i\">وب‌سایت آیدا</a> ببینید."
+
+msgid "<strong>Aida</strong> (<a href=\"https://aidasales.ir\">aidasales.ir</a>) is an AI sales assistant that talks to your customers wherever they are — website, Instagram, Telegram, and CRM — 24/7. Aida answers questions, understands needs, persuades toward purchase, and records leads in your CRM so your sales team can focus on high-value conversations."
+msgstr "<strong>آیدا</strong> (<a href=\"https://aidasales.ir\">وب‌سایت آیدا</a>) در تمام ساعت‌های شبانه‌روز با مشتریان شما گفتگو می‌کند؛ پرسش‌ها را پاسخ می‌دهد، نیاز مشتری را می‌شناسد، به فرایند خرید کمک می‌کند و اطلاعات سرنخ‌های فروش را در سامانهٔ مدیریت ارتباط با مشتری ثبت می‌کند. آیدا در وب‌سایت، اینستاگرام، تلگرام و سامانهٔ مدیریت ارتباط با مشتری در دسترس است."
+
+msgid "Aivandis Sales Chatbox for Aida connects WordPress to the AI sales assistant operated at <a href=\"https://aidasales.ir\">aidasales.ir</a>, published by Aida Sales."
+msgstr "این افزونه سایت وردپرسی شما را به دستیار هوش مصنوعی فروش آیدا متصل می‌کند. سرویس آیدا در <a href=\"https://aidasales.ir\">وب‌سایت آیدا</a> ارائه می‌شود."
+
+msgid "App / channel settings: <a href=\"https://app.aidasales.ir\">https://app.aidasales.ir</a>"
+msgstr "برنامه و تنظیمات کانال: <a href=\"https://app.aidasales.ir\">https://app.aidasales.ir</a>"
+
+msgid "Live demos: <a href=\"https://aidasales.ir/i\">https://aidasales.ir/i</a>"
+msgstr "نمونه‌های زنده: <a href=\"https://aidasales.ir/i\">https://aidasales.ir/i</a>"
+
+msgid "Product &amp; pricing: <a href=\"https://aidasales.ir\">https://aidasales.ir</a>"
+msgstr "وب‌سایت و تعرفه‌ها: <a href=\"https://aidasales.ir\">https://aidasales.ir</a>"
+
+msgid "A free trial may exist on the Aida website; <strong>this plugin does not</strong> lock, gate, or time-limit any of its own code (Guidelines 5–6)."
+msgstr "<strong>امکانات خود افزونه محدودیت زمانی ندارند.</strong> شرایط اشتراک و دورهٔ آزمایشی سرویس آیدا در وب‌سایت آن ارائه می‌شود."
+
+msgid "Chat replies and leads are handled by Aida’s servers using your API key."
+msgstr "پاسخ‌های گفتگو و اطلاعات سرنخ‌های فروش در سرورهای آیدا پردازش می‌شوند."
+
+msgid "The plugin does <strong>not</strong> download or execute arbitrary code, PHP, or user-supplied scripts."
+msgstr "افزونه کد دلخواه یا اسکریپت ارائه‌شده توسط کاربران را <strong>دریافت و اجرا نمی‌کند</strong>."
+
+msgid "The chatbox script URL is a <strong>fixed official endpoint</strong> (<code>cdn.aidasales.ir</code>). Site owners cannot enter an arbitrary remote script URL."
+msgstr "نشانی بارگذاری چت‌باکس <strong>از پیش تعیین شده</strong> و متعلق به شبکهٔ توزیع محتوای آیدا است (<code>cdn.aidasales.ir</code>)؛ مدیر سایت نمی‌تواند نشانی دلخواهی برای اسکریپت وارد کند."
+
+msgid "Collect visitor name and phone before chat"
+msgstr "دریافت نام و شمارهٔ تماس بازدیدکننده پیش از گفتگو"
+
+msgid "FAQ suggestion questions (up to 3)"
+msgstr "حداکثر سه پرسش پیشنهادی برای شروع گفتگو"
+
+msgid "Brand colors"
+msgstr "رنگ اصلی چت‌باکس و پس‌زمینهٔ پیام‌های آیدا"
+
+msgid "Thinking / processing UI"
+msgstr "نمایش وضعیت پردازش پاسخ"
+
+msgid "Auto-open delay and “open once”"
+msgstr "تأخیر باز شدن خودکار و گزینهٔ «فقط یک بار باز شود»"
+
+msgid "Distance from bottom and side (desktop &amp; mobile) so the button clears navbars and scrollbars"
+msgstr "فاصله از پایین و کنار صفحه، به‌صورت جداگانه برای رایانه و موبایل"
+
+msgid "Position (left / right) and default open or closed state"
+msgstr "نمایش در گوشهٔ چپ یا راست صفحه و وضعیت اولیهٔ باز یا بسته"
+
+msgid "API key from your Aida account"
+msgstr "کلید اتصال حساب آیدا"
+
+msgid "Privacy"
+msgstr "حریم خصوصی"
+
+msgid "Translations"
+msgstr "زبان فارسی"
+
+msgid "About Aida (the service)"
+msgstr "سرویس آیدا"
+
+msgid "What this plugin does"
+msgstr "امکانات افزونه"
+
+msgid "Initial release: admin settings, live config loader, cache-friendly updates, English / Persian UI, Aida branding."
+msgstr "انتشار نخست با تنظیمات پیشخوان، دریافت پویای تنظیمات و سازگاری با کش."
+
+msgid "Fix: show seconds and “Open once” when auto-open is enabled; same for the visitor-info form text."
+msgstr "اصلاح نمایش گزینه‌های تأخیر باز شدن خودکار و متن فرم دریافت اطلاعات."
+
+msgid "Clarify that the connector serves Aida Sales at aidasales.ir."
+msgstr "روشن‌تر شدن توضیح ارتباط افزونه با سرویس آیدا."
+
+msgid "Exclude directory artwork and development files from the installation ZIP."
+msgstr "خارج کردن تصاویر صفحهٔ معرفی و فایل‌های توسعه از بستهٔ نصب."
+
+msgid "Use WordPress language packs instead of bundled translations and manual text-domain loading."
+msgstr "استفاده از بسته‌های زبان وردپرس برای دریافت ترجمه‌ها."
+
+msgid "Prefix view variables and document third-party cache hooks for Plugin Check."
+msgstr "اصلاح موارد گزارش‌شده در بررسی استانداردهای کدنویسی و هماهنگی با ابزارهای کش."
+
+msgid "Sanitize submitted settings at the request boundary and unslash them only once."
+msgstr "بهبود پاک‌سازی داده‌های فرم تنظیمات و حفظ صحیح نویسه‌ها و خطوط متن."
+
+msgid "Preserve saved settings and the legacy configuration endpoint."
+msgstr "حفظ تنظیمات ذخیره‌شده و سازگاری با نشانی قدیمی دریافت تنظیمات."
+
+msgid "Rename the plugin to Aivandis Sales Chatbox for Aida with the aivandis-sales-chatbox-for-aida text domain."
+msgstr "هماهنگ‌سازی شناسه‌ها و بستهٔ نصب با نام تأییدشدهٔ افزونه در مخزن وردپرس."

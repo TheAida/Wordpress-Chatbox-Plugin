@@ -1,3 +1,14 @@
+# Publication status — 15 December 2026
+
+The directory approved the plugin and assigned the registered slug. Version 1.0.4 was published in SVN revision 3869913. The public listing and downloadable ZIP were verified; all 22 runtime file hashes matched the tested package.
+
+The official Aida icon and fully Persian banner were published separately in SVN assets revision 3869983. Both icon sizes and both banner sizes return HTTP 200 from SVN and the WordPress image CDN, with exact hashes matching `.wordpress-org/aida/`. The public directory page was still serving its previous cached artwork at verification time; distinguish uploaded/CDN-ready images from final page cache propagation.
+
+The owner reviewed the Persian text. All 55 official plugin strings and 54 directory strings were submitted to the Stable and Development translation sets, with zero formatting warnings. They are Waiting for a Persian editor's approval. No official Persian language pack is available yet. No email was sent.
+
+The historical review notes below are retained for context; their pending-approval status is superseded by this publication record.
+
+---
 # Current review update — 13 December 2026
 
 The reviewer accepted aidasales.ir domain verification but rejected the old Aida Chatbox display name and slug. The replacement is **Aivandis Sales Chatbox for Aida**, requested slug `aivandis-sales-chatbox-for-aida`, version 1.0.4. The plugin header, text domain, main filename, admin title, ZIP root, translation source and GitHub release workflow use the replacement identity. Existing internal settings keys and a legacy REST config route remain compatible.

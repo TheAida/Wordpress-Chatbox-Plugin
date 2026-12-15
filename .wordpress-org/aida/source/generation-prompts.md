@@ -1,0 +1,11 @@
+# Directory artwork generation
+
+Mode: built-in image_gen. Reference assets: the owner's AidaFace.png and aidaLogo.png. Final raster exports use the exact WordPress.org sizes; no English text appears in the final banner.
+
+## Icon
+
+Use case: identity-preserve / compositing. Create a clean square WordPress plugin directory icon using the attached official Aida character illustration as the exact brand asset. Preserve the character's existing black linework, sunglasses, hair bun, turquoise headphones, smile and lightning symbol faithfully; do not redesign, change expression, add props, add text or introduce another person. Center the complete character on a pure white square canvas with balanced generous padding, sized large enough to remain readable at 128x128. Flat 2D crisp clean edges, no shadows, no gradients, no decorative border, no watermark. Output a single square high-resolution icon, ideally 1024x1024.
+
+## Final Persian banner
+
+Use case: compositing / text-localization. Produce a finished professional WordPress plugin header banner for Persian-speaking customers. Entirely Persian lettering: NO Latin or English characters anywhere. In particular do not include the word Aivandis or any transliteration of it. Exact large Persian title: «چت‌باکس فروش آیدا». Exact smaller subtitle below: «دستیار هوش مصنوعی فروش و پاسخ‌گویی». Correct connected Persian glyphs, right-to-left typesetting, zero typos, highly legible modern Persian sans-serif type. Use image 2 as the official turquoise Persian «آیدا» wordmark, preserving its exact geometry; place the wordmark neatly above the title at the upper right, small enough to leave the title dominant. Use image 1 as the official Aida character on the left, with complete illustration visible: black linework, sunglasses, hair bun, turquoise headphones, smile and lightning symbol. Preserve this identity, expression and accessories faithfully. Layout is right-to-left: generous right-aligned text area on the right, character on the left. Pure white background, black type, official turquoise #00af9e accents, balanced generous margins. Target wide aspect ratio 1544:500 about 3.088:1. Crisp flat 2D minimal design. No English words, no website URL, no personal names, no watermark, no frame or extra graphic elements. Keep every element fully inside the image, no cropped type or illustration.
