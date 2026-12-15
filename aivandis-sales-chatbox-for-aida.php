@@ -3,7 +3,7 @@
  * Plugin Name:       Aivandis Sales Chatbox for Aida
  * Plugin URI:        https://github.com/TheAida/Wordpress-Chatbox-Plugin
  * Description:       Connect your WordPress site to the Aida Sales service at aidasales.ir with Aivandis Sales Chatbox for Aida.
- * Version:           1.0.4
+ * Version:           1.0.5
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Aida Sales
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AIDA_CHATBOX_VERSION', '1.0.4' );
+define( 'AIDA_CHATBOX_VERSION', '1.0.5' );
 define( 'AIDA_CHATBOX_FILE', __FILE__ );
 define( 'AIDA_CHATBOX_PATH', plugin_dir_path( __FILE__ ) );
 define( 'AIDA_CHATBOX_URL', plugin_dir_url( __FILE__ ) );

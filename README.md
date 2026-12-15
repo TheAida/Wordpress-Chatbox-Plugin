@@ -85,7 +85,7 @@ When the chatbox is enabled and an API key is set, the visitor browser loads scr
 
 ## Building the WordPress.org ZIP
 
-Run `python tools/build_release.py` from the repository. The script creates `dist/aivandis-sales-chatbox-for-aida-1.0.4.zip` with one `aivandis-sales-chatbox-for-aida/` root and an explicit runtime allowlist. Directory artwork (`.wordpress-org/`), translation source (`languages/`), tests, tools, review notes, Git files and earlier builds stay outside the ZIP. Upload directory artwork separately to the WordPress.org SVN assets directory after approval.
+Run `python tools/build_release.py` from the repository. The script creates `dist/aivandis-sales-chatbox-for-aida-1.0.5.zip` with one `aivandis-sales-chatbox-for-aida/` root and an explicit runtime allowlist. Directory artwork (`.wordpress-org/`), translation source (`languages/`), tests, tools, review notes, Git files and earlier builds stay outside the ZIP. Upload directory artwork separately to the WordPress.org SVN assets directory after approval.
 
 Translations use the `aivandis-sales-chatbox-for-aida` text domain and WordPress language packs. The Persian `.po` file remains in `languages/` as contribution source for translate.wordpress.org; it is not loaded or shipped with the plugin. Until a language pack is published or installed by the site administrator, source strings display in English.
 
@@ -93,4 +93,8 @@ See [the review follow-up notes](docs/wordpress-org-review.md) for DNS ownership
 
 ## Automatic GitHub releases
 
-Push a new tag matching the plugin header, runtime version and readme stable tag (for example `v1.0.4`) to run `.github/workflows/release.yml`. The workflow builds the install ZIP and publishes it as a GitHub release. WordPress.org submission and SVN deployment remain separate.
+Push a new tag matching the plugin header, runtime version and readme stable tag (for example `v1.0.5`) to run `.github/workflows/release.yml`. The workflow builds the install ZIP and publishes it as a GitHub release. WordPress.org submission and SVN deployment remain separate.
+
+## Persian release candidate
+
+Version 1.0.5 is a release candidate. Run `python tools/check_translations.py` before building it. All existing plugin and directory strings have reviewed Persian contribution sources. The public language pack remains dependent on Persian editor approval in translate.wordpress.org; do not advertise the pack as published until the translations API confirms it. Directory artwork is maintained in `.wordpress-org/aida/`.

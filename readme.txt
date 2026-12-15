@@ -4,7 +4,7 @@ Tags: chatbot, ai chat, live chat, customer support, sales
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,6 +87,10 @@ The WordPress plugin is free (GPLv2). Aida’s AI service is a separate subscrip
 Visit [aidasales.ir/i](https://aidasales.ir/i) for live demos.
 
 == Changelog ==
+
+= 1.0.5 =
+* Complete the Persian translation sources for WordPress language packs.
+* Validate translation coverage, placeholders and directory markup before building releases.
 
 = 1.0.4 =
 * Rename the plugin to Aivandis Sales Chatbox for Aida with the aivandis-sales-chatbox-for-aida text domain.

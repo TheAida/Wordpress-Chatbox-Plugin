@@ -38,6 +38,9 @@ jobs:
               raise SystemExit('Runtime version must match the plugin header')
           PY
 
+      - name: Validate Persian translations
+        run: python tools/check_translations.py
+
       - name: Check PHP and JavaScript syntax
         shell: bash
         run: |

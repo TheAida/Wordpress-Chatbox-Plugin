@@ -1,6 +1,6 @@
 # Persian text reviewed and approved by the owner in this publication session.
 msgid ""
-msgstr "Project-Id-Version: چت‌باکس فروش آیدا 1.0.4\nReport-Msgid-Bugs-To: https://aidasales.ir\nLanguage: fa_IR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: aivandis-sales-chatbox-for-aida\n"
+msgstr "Project-Id-Version: چت‌باکس فروش آیدا 1.0.5\nReport-Msgid-Bugs-To: https://aidasales.ir\nLanguage: fa_IR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: aivandis-sales-chatbox-for-aida\n"
 
 msgid "Settings saved. Page caches were purged so the chatbox updates immediately."
 msgstr "تنظیمات ذخیره شد. کش صفحات پاک شد تا چت‌باکس بلافاصله به‌روز شود."

@@ -1,6 +1,6 @@
 # Persian text reviewed and approved by the owner in this publication session.
 msgid ""
-msgstr "Project-Id-Version: چت‌باکس فروش آیدا 1.0.4\nReport-Msgid-Bugs-To: https://aidasales.ir\nLanguage: fa_IR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: aivandis-sales-chatbox-for-aida\n"
+msgstr "Project-Id-Version: چت‌باکس فروش آیدا 1.0.5\nReport-Msgid-Bugs-To: https://aidasales.ir\nLanguage: fa_IR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: aivandis-sales-chatbox-for-aida\n"
 
 msgid "Connect your site to the Aida AI sales assistant at aidasales.ir. Embed and configure its chatbox from the admin."
 msgstr "چت‌باکس آیدا را به سایت وردپرسی خود اضافه کنید و ظاهر و رفتار آن را از پیشخوان تنظیم کنید."
@@ -163,3 +163,11 @@ msgstr "حفظ تنظیمات ذخیره‌شده و سازگاری با نشا�
 
 msgid "Rename the plugin to Aivandis Sales Chatbox for Aida with the aivandis-sales-chatbox-for-aida text domain."
 msgstr "هماهنگ‌سازی شناسه‌ها و بستهٔ نصب با نام تأییدشدهٔ افزونه در مخزن وردپرس."
+
+#. Draft changelog entry for the 1.0.5 candidate; not yet submitted to GlotPress.
+msgid "Complete the Persian translation sources for WordPress language packs."
+msgstr "تکمیل متن‌های فارسی برای انتشار از طریق بسته‌های زبان وردپرس."
+
+#. Draft changelog entry for the 1.0.5 candidate; not yet submitted to GlotPress.
+msgid "Validate translation coverage, placeholders and directory markup before building releases."
+msgstr "بررسی کامل بودن ترجمه‌ها، جای‌نگهدارها و قالب‌بندی متن معرفی پیش از ساخت نسخه‌ها."
